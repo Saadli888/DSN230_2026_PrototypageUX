@@ -5,3 +5,5 @@ Le principe est de faire une baguette qui réagit au mouvement. Les lumières so
 Le code utilise l'accéléromètre de la carte pour détecter le mouvement.
 
 Version reconstituée du code.
+
+![Baguette magique](baguette-magique.webp)
