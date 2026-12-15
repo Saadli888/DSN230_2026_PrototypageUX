@@ -6,4 +6,4 @@ Matériel : feutrine, tissu conducteur, fil conducteur et Circuit Playground Exp
 
 Je trouve intéressant de pouvoir utiliser le tissu comme une interface au lieu d'avoir des boutons classiques.
 
-Concept.
+Je n’ai pas de photo pour ce projet.
